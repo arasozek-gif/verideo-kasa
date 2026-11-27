@@ -64,7 +64,7 @@ The app also works offline. With optional sync, up to three phones in the same s
 
 ## Installation
 
-A ready-made APK can be downloaded from the [Releases](../../releases) page. Android may ask for permission to install from unknown sources.
+⬇ [Download the APK (Android, 60 MB)](https://github.com/arasozek-gif/verideo-kasa/releases/download/v1.4.2/VERIDEO-Kasa-1.4.2.apk) · all versions: [Releases](../../releases). Shop sync is off in this APK. Android may ask for permission to install from unknown sources.
 
 The app was developed and tested on Android.
 

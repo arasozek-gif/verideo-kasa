@@ -64,7 +64,7 @@ Uygulama internetsiz de çalışır. İsteğe bağlı eşitlemeyle aynı dükkâ
 
 ## Kurulum
 
-Hazır APK dosyası [Releases](../../releases) sayfasından indirilebilir. Android'de "bilinmeyen kaynaklardan yükleme" izni gerekebilir.
+⬇ [APK dosyasını indir (Android, 60 MB)](https://github.com/arasozek-gif/verideo-kasa/releases/download/v1.4.2/VERIDEO-Kasa-1.4.2.apk) · tüm sürümler: [Releases](../../releases). Bu APK'da dükkân eşitlemesi kapalıdır. Android'de "bilinmeyen kaynaklardan yükleme" izni gerekebilir.
 
 Uygulama Android'de geliştirildi ve denendi.
 
