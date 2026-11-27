@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "VERIDEO Kasa",
+    "slug": "verideo-kasa",
+    "version": "1.4.2",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0f1e36",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.verideo.kasa",
+      "versionCode": 8,
+      "adaptiveIcon": {
+        "backgroundColor": "#0f1e36",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "softwareKeyboardLayoutMode": "resize",
+      "permissions": ["CAMERA", "VIBRATE"],
+      "blockedPermissions": ["android.permission.RECORD_AUDIO"]
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-sharing",
+      "expo-mail-composer",
+      ["expo-audio", { "microphonePermission": false, "recordAudioAndroid": false }],
+      ["expo-camera", { "cameraPermission": "Barkod okutmak için kamera gerekiyor.", "microphonePermission": false, "recordAudioAndroid": false }],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableMinifyInReleaseBuilds": false,
+            "enableShrinkResourcesInReleaseBuilds": false
+          }
+        }
+      ],
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 220,
+          "resizeMode": "contain",
+          "backgroundColor": "#0f1e36"
+        }
+      ],
+      "./plugins/withReleaseSigning"
+    ]
+  }
+}

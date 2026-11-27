@@ -1,0 +1,18 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Yalnız 10 karakterlik dükkân kodunu bilenler okuyup yazabilir; dükkân listesi görülemez.
+    match /shops/{code} {
+      allow get, create, update: if code.size() == 10;
+      // En fazla 3 telefon: yalnız 1, 2 ve 3 numaralı yuvalar
+      match /devices/{slot} {
+        allow read: if code.size() == 10;
+        allow write: if code.size() == 10 && slot in ['1', '2', '3'];
+      }
+      // Yalnız uygulamanın kullandığı bölümler
+      match /{coll}/{doc} {
+        allow read, write: if code.size() == 10 && coll in ['products', 'sales', 'moves'];
+      }
+    }
+  }
+}
